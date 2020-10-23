@@ -1,5 +1,3 @@
-# Description of key algorithms
-
 This page explains the mechanism of algorithms implemented in the final product.
 
 ## Authentication - (Passport.js, Bcrypt.js)
