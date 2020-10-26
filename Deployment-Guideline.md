@@ -83,6 +83,6 @@ Steps just indicate the various steps you want to run on that job
 uses: actions/checkout@v2
 ```
 
-Github has some already define Actions, we are using version 1 of the checkout action this is responsible for cloning the repo and checking into our project directory.
+Github has some already define Actions, we are using version 2 of the checkout action this is responsible for cloning the repo and checking into our project directory.
 
 The other steps just show how to run one or more commands in the shell.
