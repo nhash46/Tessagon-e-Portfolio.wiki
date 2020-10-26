@@ -1,3 +1,6 @@
+## CI/CD pipeline
+Using Github Actions, we are able to support CI/CD for our web application.
+
 ## Breakdown of CI/CD pipeline
 Sourced from /github/workflows/node.js.yml
 ```yml
@@ -86,3 +89,17 @@ uses: actions/checkout@v2
 Github has some already define Actions, we are using version 2 of the checkout action this is responsible for cloning the repo and checking into our project directory.
 
 The other steps just show how to run one or more commands in the shell.
+
+## Running a local server
+To run the server remotely on your device, enter the following into your terminal:
+```
+npm install nodemon 
+```
+
+```
+nodemon app
+```
+Then we can access the web application on:
+```
+http://localhost:3000/
+```
