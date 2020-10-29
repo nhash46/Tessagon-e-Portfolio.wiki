@@ -1,4 +1,4 @@
-![](https://i.imgur.com/K492kxn.png)
+![](https://github.com/nhash46/Tessagon-e-Portfolio/blob/master/documentation/Architecture%20Diagram.png?raw=true)
 
 ### 1. User Interface:
 * The user sends a HTTP request to the express application
