@@ -76,10 +76,10 @@
 * Model that stores information relevant to a single skill artefact belonging to a user
 * References the User model as an attribute
 
-## Report
+### Report
 * Model that stores information relevant to a single report artefact created by a user
 * References the Comment model as an attribute
 
-## Achievement
+### Achievement
 * Model that stores information relevant to a single achievement artefact belonging to a user
 * References the User model as an attribute
