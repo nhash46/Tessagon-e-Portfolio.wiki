@@ -28,6 +28,18 @@
 * Describes the application logic concerning user skill objects. 
 * Ie. Adding, Editing, Deleting 
 
+### Admin Controller:  
+* Describes the application logic concerning user objects with administrative privileges. 
+* Ie. Viewing all users, banning users, unbanning users, etc 
+
+### Report Controller:  
+* Describes the application logic concerning report objects. 
+* Ie. Creating new reports, deleting reports, etc
+
+### Achievement Controller:  
+* Describes the application logic concerning achievement objects. 
+* Ie. Adding, Editing, Deleting
+
 # Models
 ### User
 * Fundamental model that stores all relevant information of a particular user
@@ -62,4 +74,12 @@
 
 ### Skill
 * Model that stores information relevant to a single skill artefact belonging to a user
+* References the User model as an attribute
+
+## Report
+* Model that stores information relevant to a single report artefact created by a user
+* References the Comment model as an attribute
+
+## Achievement
+* Model that stores information relevant to a single achievement artefact belonging to a user
 * References the User model as an attribute
